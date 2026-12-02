@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/AqueGen/SquadCD/compare/v0.6.0...v0.6.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **toc:** support 12.1.7 (interface 120107) ([#29](https://github.com/AqueGen/SquadCD/issues/29)) ([2ad0d88](https://github.com/AqueGen/SquadCD/commit/2ad0d889dc7d5987effe6c8123ff9a3181ea30ea))
+
 ## [0.6.0](https://github.com/AqueGen/SquadCD/compare/v0.5.0...v0.6.0) (2026-11-03)
 
 
