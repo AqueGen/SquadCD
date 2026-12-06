@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.2](https://github.com/AqueGen/SquadCD/compare/v0.6.1...v0.6.2) (2026-12-06)
+
+
+### Bug Fixes
+
+* **anchors:** skip spell and item buttons that target a unit ([#31](https://github.com/AqueGen/SquadCD/issues/31)) ([39769cc](https://github.com/AqueGen/SquadCD/commit/39769cc563c9aaa1afbb45adb11e82a4aa0c1dd9))
+
 ## [0.6.1](https://github.com/AqueGen/SquadCD/compare/v0.6.0...v0.6.1) (2026-12-02)
 
 
