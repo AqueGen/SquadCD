@@ -143,11 +143,6 @@ end)
 driver:RegisterEvent("PLAYER_REGEN_ENABLED")
 driver:RegisterEvent("DISPLAY_SIZE_CHANGED")
 driver:RegisterEvent("UI_SCALE_CHANGED")
--- Party frames shown solo exist only while Edit Mode is open.
-if EventRegistry then
-    EventRegistry:RegisterCallback("EditMode.Enter", function() Display.Rebuild() end, Display)
-    EventRegistry:RegisterCallback("EditMode.Exit", function() Display.Rebuild() end, Display)
-end
 
 local previous = ns.Group.OnRoster
 ns.Group.OnRoster = function(list)

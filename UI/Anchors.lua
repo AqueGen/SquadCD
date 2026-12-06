@@ -23,8 +23,11 @@ local function usable(frame)
     return plain(frame, "IsForbidden") == false and plain(frame, "IsVisible") == true
 end
 
+local CASTS = { spell = true, item = true, macro = true, action = true }
+
 local function unitOf(frame)
     if plain(frame, "IsObjectType", "Button") ~= true then return end
+    if CASTS[plain(frame, "GetAttribute", "type")] then return end
     local unit = plain(frame, "GetAttribute", "unit")
     return unit and TOKENS[unit] and unit or nil
 end

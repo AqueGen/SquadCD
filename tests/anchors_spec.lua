@@ -11,7 +11,10 @@ local function node(opts)
     function f:IsForbidden() return false end
     function f:IsVisible() return self.opts.visible == nil and true or self.opts.visible end
     function f:IsObjectType(kind) return kind == (self.opts.kind or "Frame") end
-    function f:GetAttribute(key) return key == "unit" and self.opts.unit or nil end
+    function f:GetAttribute(key)
+        if key == "unit" then return self.opts.unit end
+        if key == "type" then return self.opts.action end
+    end
     return f
 end
 
@@ -62,6 +65,14 @@ describe("Anchors", function()
 
         ns.Anchors.Scan(true)
         assert.are.same({ own, false }, { ns.Anchors.FrameFor("player", true) })
+    end)
+
+    it("a spell button cast on the player is not a unit frame", function()
+        add(root, node({ kind = "Button", unit = "player", action = "spell" }))
+
+        ns.Anchors.Scan(true)
+
+        assert.is_nil(ns.Anchors.FrameFor("player", true))
     end)
 
     it("no frame falls back to the stack, or to nothing when solo", function()
