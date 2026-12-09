@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.0](https://github.com/AqueGen/SquadCD/compare/v0.6.2...v0.7.0) (2026-12-09)
+
+
+### Features
+
+* kick bar width, kick bar height and text size per section ([#28](https://github.com/AqueGen/SquadCD/issues/28)) ([aca80e4](https://github.com/AqueGen/SquadCD/commit/aca80e411d30ff529ac3b1c1398dba8b5729be4e))
+
 ## [0.6.2](https://github.com/AqueGen/SquadCD/compare/v0.6.1...v0.6.2) (2026-12-06)
 
 
